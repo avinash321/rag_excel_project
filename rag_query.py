@@ -1,8 +1,12 @@
 from sentence_transformers import SentenceTransformer
+import warnings
+
 import faiss
 import ollama
 
+warnings.filterwarnings("ignore")
 model = SentenceTransformer("all-MiniLM-L6-v2")
+
 index = faiss.read_index("vector.index")
 
 with open("data.csv") as f:
