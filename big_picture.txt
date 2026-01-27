@@ -1,0 +1,17 @@
+data.csv
+   ↓
+Text chunks
+   ↓
+Embedding model (sentence-transformers)
+   ↓
+FAISS Vector DB (index file)
+   ↓
+User question
+   ↓
+Top-K similar chunks retrieved
+   ↓
+Prompt + Context
+   ↓
+Hugging Face LLM API
+   ↓
+Final Answer
