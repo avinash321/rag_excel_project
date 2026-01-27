@@ -24,14 +24,14 @@ Question:
 {question}
 """
     response = ollama.chat(
-        model="phi3:mini",
+        model="llama3:8b",
         messages=[{"role": "user", "content": prompt}]
     )
     
     return response["message"]["content"]
 
 #question = "Tell me the highest paid employee name?"
-question = "Can you give me the count of how many Males and Females are exist in this employee data?"
+question = "Did we have Infosys Ltd company in this list?"
 context = retrieve(question)
 
 print(ask_llm(context, question))

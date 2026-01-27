@@ -1,101 +1,13 @@
-Employee_ID	Name	Age	Gender	Department	Designation	Salary	Experience_Years	Email	City
-1	Rahul Patel	41	Female	HR	Engineer	1655538	24	rahul.patel1@company.com	Chennai
-2	Raj Kumar	33	Female	HR	Manager	477228	7	raj.kumar2@company.com	Bangalore
-3	Anil Das	32	Female	HR	Analyst	643510	25	anil.das3@company.com	Mumbai
-4	Deepak Verma	46	Female	IT	Analyst	1294030	16	deepak.verma4@company.com	Bangalore
-5	Deepak Das	32	Male	IT	Senior Engineer	1261169	15	deepak.das5@company.com	Chennai
-6	Sunil Patel	23	Female	IT	Engineer	1398241	1	sunil.patel6@company.com	Pune
-7	Kiran Patel	24	Female	IT	Lead	1889840	6	kiran.patel7@company.com	Chennai
-8	Suresh Sharma	28	Male	Operations	Senior Engineer	1508643	6	suresh.sharma8@company.com	Hyderabad
-9	Anil Mehta	50	Male	Marketing	Lead	1445916	17	anil.mehta9@company.com	Bangalore
-10	Amit Reddy	40	Male	Operations	Manager	710808	29	amit.reddy10@company.com	Pune
-11	Suresh Das	23	Male	Operations	Senior Engineer	656035	25	suresh.das11@company.com	Bangalore
-12	Suresh Sharma	51	Female	Finance	Engineer	1181780	10	suresh.sharma12@company.com	Chennai
-13	Vijay Mehta	32	Female	IT	Engineer	1751151	6	vijay.mehta13@company.com	Mumbai
-14	Kiran Gupta	48	Female	Sales	Manager	1056448	5	kiran.gupta14@company.com	Hyderabad
-15	Suresh Mehta	26	Male	Sales	Lead	642880	10	suresh.mehta15@company.com	Pune
-16	Suresh Gupta	22	Female	Operations	Senior Engineer	1315401	16	suresh.gupta16@company.com	Bangalore
-17	Raj Singh	22	Female	HR	Senior Engineer	1146547	26	raj.singh17@company.com	Delhi
-18	Anil Verma	49	Female	Operations	Manager	1957400	25	anil.verma18@company.com	Mumbai
-19	Sunil Das	37	Male	IT	Lead	1540197	10	sunil.das19@company.com	Mumbai
-20	Vijay Kumar	35	Male	Marketing	Engineer	1348941	18	vijay.kumar20@company.com	Chennai
-21	Rahul Das	37	Female	Operations	Analyst	1955074	9	rahul.das21@company.com	Bangalore
-22	Raj Mehta	34	Male	Operations	Lead	543807	26	raj.mehta22@company.com	Bangalore
-23	Rahul Sharma	45	Male	HR	Analyst	1333869	15	rahul.sharma23@company.com	Pune
-24	Anil Das	46	Female	HR	Analyst	1111321	25	anil.das24@company.com	Hyderabad
-25	Deepak Singh	36	Male	Marketing	Engineer	1344321	29	deepak.singh25@company.com	Delhi
-26	Deepak Das	34	Female	Sales	Lead	1274457	20	deepak.das26@company.com	Bangalore
-27	Sunil Verma	22	Male	IT	Lead	1949064	1	sunil.verma27@company.com	Pune
-28	Rahul Gupta	47	Male	Marketing	Lead	502483	7	rahul.gupta28@company.com	Delhi
-29	Kiran Sharma	35	Male	IT	Analyst	419959	16	kiran.sharma29@company.com	Bangalore
-30	Amit Mehta	42	Female	Operations	Engineer	1376118	12	amit.mehta30@company.com	Hyderabad
-31	Anil Kumar	44	Female	Sales	Analyst	991482	4	anil.kumar31@company.com	Chennai
-32	Suresh Iyer	48	Female	Sales	Senior Engineer	1514979	15	suresh.iyer32@company.com	Chennai
-33	Raj Reddy	36	Female	Sales	Engineer	1440739	20	raj.reddy33@company.com	Chennai
-34	Rahul Iyer	45	Male	Finance	Lead	768754	5	rahul.iyer34@company.com	Delhi
-35	Deepak Sharma	38	Male	Sales	Manager	1956824	5	deepak.sharma35@company.com	Delhi
-36	Vijay Verma	39	Female	IT	Engineer	1964072	19	vijay.verma36@company.com	Bangalore
-37	Vijay Sharma	51	Male	Finance	Engineer	1344094	26	vijay.sharma37@company.com	Hyderabad
-38	Amit Mehta	54	Male	Operations	Lead	922603	4	amit.mehta38@company.com	Pune
-39	Anil Kumar	47	Female	Sales	Senior Engineer	837535	16	anil.kumar39@company.com	Pune
-40	Rahul Patel	42	Male	Operations	Lead	1178444	26	rahul.patel40@company.com	Pune
-41	Suresh Reddy	30	Male	Marketing	Senior Engineer	955639	14	suresh.reddy41@company.com	Mumbai
-42	Deepak Singh	26	Female	Operations	Senior Engineer	792274	1	deepak.singh42@company.com	Hyderabad
-43	Deepak Reddy	24	Female	Finance	Engineer	1628955	28	deepak.reddy43@company.com	Delhi
-44	Anil Das	25	Male	IT	Lead	1589395	29	anil.das44@company.com	Bangalore
-45	Sunil Verma	54	Male	Finance	Analyst	1010937	30	sunil.verma45@company.com	Bangalore
-46	Ravi Singh	55	Male	HR	Senior Engineer	864330	15	ravi.singh46@company.com	Delhi
-47	Kiran Singh	35	Male	Operations	Analyst	1691731	9	kiran.singh47@company.com	Pune
-48	Anil Kumar	35	Male	Marketing	Engineer	1168983	2	anil.kumar48@company.com	Bangalore
-49	Amit Gupta	25	Female	Marketing	Engineer	616122	20	amit.gupta49@company.com	Mumbai
-50	Raj Sharma	43	Male	IT	Senior Engineer	1859574	23	raj.sharma50@company.com	Chennai
-51	Rahul Mehta	48	Male	Operations	Analyst	682782	19	rahul.mehta51@company.com	Bangalore
-52	Raj Verma	34	Male	IT	Engineer	1349323	5	raj.verma52@company.com	Bangalore
-53	Anil Iyer	38	Male	Sales	Analyst	849387	18	anil.iyer53@company.com	Pune
-54	Amit Gupta	26	Female	Operations	Senior Engineer	797238	14	amit.gupta54@company.com	Mumbai
-55	Kiran Gupta	55	Female	IT	Engineer	557252	17	kiran.gupta55@company.com	Chennai
-56	Amit Sharma	29	Male	Sales	Senior Engineer	1615579	27	amit.sharma56@company.com	Pune
-57	Amit Verma	53	Male	Finance	Lead	722042	8	amit.verma57@company.com	Pune
-58	Suresh Reddy	35	Male	HR	Analyst	1164979	3	suresh.reddy58@company.com	Delhi
-59	Amit Singh	26	Male	HR	Engineer	960384	18	amit.singh59@company.com	Bangalore
-60	Raj Mehta	55	Female	IT	Manager	1864624	23	raj.mehta60@company.com	Mumbai
-61	Amit Verma	45	Male	IT	Lead	1314691	3	amit.verma61@company.com	Bangalore
-62	Ravi Iyer	29	Male	Operations	Lead	742029	9	ravi.iyer62@company.com	Hyderabad
-63	Ravi Kumar	51	Female	Operations	Analyst	1511919	20	ravi.kumar63@company.com	Delhi
-64	Rahul Sharma	25	Female	IT	Manager	1942218	4	rahul.sharma64@company.com	Pune
-65	Sunil Kumar	52	Male	Operations	Senior Engineer	999611	22	sunil.kumar65@company.com	Bangalore
-66	Ravi Das	53	Female	Finance	Lead	1997983	2	ravi.das66@company.com	Delhi
-67	Anil Mehta	33	Female	Sales	Senior Engineer	1989409	29	anil.mehta67@company.com	Pune
-68	Suresh Mehta	52	Female	Marketing	Manager	576962	28	suresh.mehta68@company.com	Pune
-69	Ravi Gupta	33	Female	Finance	Lead	1371094	18	ravi.gupta69@company.com	Hyderabad
-70	Rahul Patel	48	Male	Sales	Senior Engineer	1464116	22	rahul.patel70@company.com	Chennai
-71	Vijay Kumar	37	Female	Sales	Manager	527536	11	vijay.kumar71@company.com	Delhi
-72	Vijay Mehta	28	Female	Sales	Lead	1852650	4	vijay.mehta72@company.com	Mumbai
-73	Kiran Reddy	33	Female	Finance	Engineer	1971309	20	kiran.reddy73@company.com	Pune
-74	Deepak Das	33	Female	HR	Analyst	721615	21	deepak.das74@company.com	Delhi
-75	Suresh Kumar	33	Male	Sales	Manager	1952343	9	suresh.kumar75@company.com	Delhi
-76	Ravi Patel	48	Female	Operations	Lead	809366	9	ravi.patel76@company.com	Delhi
-77	Anil Verma	25	Female	HR	Lead	917613	8	anil.verma77@company.com	Bangalore
-78	Raj Singh	42	Female	Marketing	Analyst	732465	28	raj.singh78@company.com	Mumbai
-79	Vijay Mehta	42	Male	Marketing	Manager	1945852	2	vijay.mehta79@company.com	Pune
-80	Amit Patel	32	Male	IT	Analyst	1436537	13	amit.patel80@company.com	Bangalore
-81	Amit Patel	26	Male	Sales	Analyst	667180	12	amit.patel81@company.com	Bangalore
-82	Kiran Patel	44	Female	Finance	Analyst	1903760	24	kiran.patel82@company.com	Chennai
-83	Deepak Reddy	53	Female	IT	Analyst	1225260	5	deepak.reddy83@company.com	Pune
-84	Ravi Patel	50	Male	Marketing	Analyst	1085977	9	ravi.patel84@company.com	Delhi
-85	Amit Sharma	39	Female	Sales	Analyst	431784	13	amit.sharma85@company.com	Hyderabad
-86	Anil Verma	48	Male	Sales	Manager	600887	6	anil.verma86@company.com	Pune
-87	Suresh Kumar	31	Female	HR	Senior Engineer	1213003	20	suresh.kumar87@company.com	Mumbai
-88	Ravi Iyer	52	Female	IT	Lead	1607628	21	ravi.iyer88@company.com	Mumbai
-89	Ravi Verma	30	Male	Sales	Manager	1453785	24	ravi.verma89@company.com	Pune
-90	Kiran Singh	55	Female	Marketing	Lead	1570698	1	kiran.singh90@company.com	Bangalore
-91	Vijay Reddy	44	Female	HR	Analyst	1790410	16	vijay.reddy91@company.com	Delhi
-92	Suresh Kumar	55	Male	IT	Analyst	1507855	3	suresh.kumar92@company.com	Hyderabad
-93	Anil Singh	54	Male	HR	Lead	472965	24	anil.singh93@company.com	Bangalore
-94	Amit Das	46	Male	IT	Manager	1841396	5	amit.das94@company.com	Bangalore
-95	Rahul Singh	36	Female	HR	Analyst	1172157	27	rahul.singh95@company.com	Bangalore
-96	Raj Singh	33	Female	HR	Engineer	773094	9	raj.singh96@company.com	Chennai
-97	Vijay Sharma	36	Male	HR	Senior Engineer	1926536	5	vijay.sharma97@company.com	Chennai
-98	Suresh Sharma	51	Male	Operations	Lead	882216	6	suresh.sharma98@company.com	Hyderabad
-99	Kiran Reddy	27	Female	Sales	Manager	1503598	27	kiran.reddy99@company.com	Pune
-100	Ravi Kumar	26	Male	HR	Engineer	1027710	15	ravi.kumar100@company.com	Bangalore
+Market capitalization values are approximate and for learning purposes only.
+Company Name Market Capitalization (■ Crores)
+
+Reliance Industries Ltd 18,68,100
+HDFC Bank Ltd 15,10,900
+Tata Consultancy Services Ltd 11,42,500
+Bharti Airtel Ltd 12,02,000
+ICICI Bank Ltd 9,56,800
+State Bank of India 9,72,100
+Infosys Ltd 6,87,600
+Hindustan Unilever Ltd 5,64,100
+Bajaj Finance Ltd 5,68,600
+Larsen & Toubro Ltd 4,65,400
